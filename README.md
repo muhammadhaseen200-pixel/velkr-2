@@ -1,21 +1,16 @@
 # VELKR website
+Updated design: larger typography, cleaner spacing, and the Work section/navigation removed.
 
-A responsive, static one-page website for VELKR.
+## Files
+- `index.html`
+- `style.css`
+- `script.js`
 
-## Preview locally
-Open `index.html` in a browser.
+## Update your existing GitHub repository
+1. Open your `velkr-website` repository.
+2. Open each existing file and choose the pencil (Edit) icon.
+3. Replace its contents with the matching file from this ZIP, then commit the changes.
+   - Or delete the old files and upload these three files from the extracted folder.
+4. Cloudflare Pages should automatically redeploy after the GitHub commit.
 
-## Publish for free with Cloudflare Pages
-1. Create a GitHub account and a new repository.
-2. Upload `index.html`, `style.css`, and `script.js` to the repository root.
-3. In Cloudflare, open Workers & Pages → Create → Pages → Connect to Git.
-4. Select the repository.
-5. For a plain static site, leave the build command empty and set the output directory to `/` (or `.` if requested).
-6. Deploy. Cloudflare gives you a `*.pages.dev` address.
-
-No builder watermark is included. A custom domain is optional and usually costs money.
-
-## Before publishing
-The email and WhatsApp links are public. Since these are personal contact details, check with a parent/guardian before publishing them. Replace them in `index.html` if you prefer a business-only contact method.
-
-The three portfolio pieces are explicitly marked as concept demonstrations, not real client projects. Replace them with actual work as you build it.
+The email and WhatsApp links are public contact details. Check with a parent/guardian before publishing them.
